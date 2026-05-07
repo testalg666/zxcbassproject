@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>Главная</title>
+        <link rel="stylesheet" href="static/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Форум отзовик онлайн работа за еду бесплатно</h1>
+        </header>
+        <main>
+            {% for i in msgs %}
+            <div>
+                <p>Пользователь {{i[0]}} написал:</p>
+                {% if i[1][0:8:] == 'https://' %}
+                <img style='max-width:200px; max-height:200px'  src="{{i[1]}}">
+                {% else %}
+                <p>{{i[1]}}</p>
+                {% endif %}
+            </div>
+            {%endfor%}
+            
+            <h2>Напиши буквы стань крутым перцем</h2>
+            <form action="/main" method="POST">
+                <input placeholder="Введите ваше сообщение"  id="text" name="text" type="text">
+                <button class="button" type="submit"> Войти </button>
+            </form>
+        </main>
+        <footer>
+            <p>Тут могла бы быть ваша реклама</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Логин</title>
+        <!-- <link rel="stylesheet" href="style/style.css"> -->
+        <style>
+            .button {
+                background-color: #007BFF; /* Синий цвет */
+                border: none;
+                color: white;
+                padding: 12px 24px;
+                text-align: center;
+                border-radius: 8px; /* Скругление углов */
+                font-size: 16px;
+                cursor: pointer;
+                transition: 0.3s; /* Плавность анимации */
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Легкая тень */
+            }
+            
+            .button:hover {
+                background-color: #0056b3; /* Затемнение при наведении */
+                box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+            }
+        </style>
+    </head>
+    <body>
+        <a href="/">asd1<p>asd2</p></a>
+        <h1>Войти</h1>
+        <p>{{msg}}</p>
+        <form action="/login" method="POST">
+            <input placeholder="login" id="login" type="text" name="login">
+            <input placeholder="Пароль"  id="password" name="password" type="password">
+            <button type="submit"> Войти </button>
+        </form>
+    </body>
+</html>
